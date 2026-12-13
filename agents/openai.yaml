@@ -1,0 +1,13 @@
+interface:
+  display_name: 曖昧關係｜該不該告白？
+  short_description: 衡量被拒絕的代價與維持曖昧的感受，找出適合自己的表達方式
+  default_prompt: 請用 $confession-decision 幫我判斷該不該告白，並擬一句讓對方自在回應的話。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
